@@ -30,7 +30,7 @@ public class BankingApp {
         UserThread t1 = new UserThread(acc);
         UserThread t2 = new UserThread(acc);
 
-        t1.start();
+        t1.start(); // We are starting the threads at here
         t2.start();
     }
 }
